@@ -1,0 +1,23 @@
+[
+    {
+        "nombre": "henry",
+        "correo": "morales06@hotmail.com",
+        "telefonos": [
+            "57140434"
+        ]
+    },
+    {
+        "nombre": "lesly",
+        "correo": "ll@gmail.com",
+        "telefonos": [
+            "53065702"
+        ]
+    },
+    {
+        "nombre": "mario bros",
+        "correo": "mm@gmaill.com",
+        "telefonos": [
+            "55276073"
+        ]
+    }
+]
